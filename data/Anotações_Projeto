@@ -1,0 +1,9 @@
+# A ideia principal desse projeto é criar um jogo simples de combate por turnos/roguelike, baseado no minecraft.
+# Os principais objetivos iniciais são:
+# Criar um sistema de combate básico, com ataque, defesa e cura.
+# Criar alguns inimigos com seus próprios status e habilidades únicas e fraquezas.
+# Criar um sistema em que o jogador possa escolher upgrades a mais além do aumento de status quando sobem de nível.
+# Talvez criar um menu para items e equipamentos.
+
+# Inicialmente o projeto não terá nada visual, o combate será mostrado pelo prompt de comandos.
+# Eventualmente vou tentar criar alguns visuais básicos para o projeto.
